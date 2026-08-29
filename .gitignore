@@ -1,0 +1,21 @@
+node_modules/
+.next/
+coverage/
+playwright-report/
+test-results/
+.tmp/
+.tools/
+references/
+artifacts/
+*.tsbuildinfo
+.env*
+!.env.example
+
+# Agent & Prompt files
+prompts/
+docs/
+AGENTS.md
+RTK.md
+.agents/
+.atlas/
+.atlasignore
