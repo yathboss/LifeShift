@@ -1,0 +1,26 @@
+
+> lifeshift@0.1.0 dev
+> next dev
+
+▲ Next.js 16.3.3 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.29.62:3000
+✓ Ready in 1964ms
+✓ Running next.config took 10ms
+Creating turbopack project { dir: 'D:\\Enginner Yatharth\\BorrowEyes', testMode: true }
+
+○ Compiling / ...
+ GET / 200 in 1444ms (next.js: 1179ms, application-code: 265ms)
+ GET / 200 in 227ms (next.js: 17ms, application-code: 211ms)
+ GET /explore 200 in 134ms (next.js: 90ms, application-code: 43ms)
+ GET /experience/move-abroad-alone 200 in 620ms (next.js: 91ms, generate-params: 392ms, application-code: 138ms)
+ GET /experience/founder-at-22 200 in 108ms (next.js: 11ms, generate-params: 16ms, application-code: 81ms)
+ GET /enter/founder-at-22 200 in 460ms (next.js: 417ms, application-code: 43ms)
+ GET /play/founder-at-22 200 in 480ms (next.js: 440ms, application-code: 41ms)
+ POST /api/ai/character-message 200 in 1481ms (next.js: 1408ms, application-code: 73ms)
+ POST /api/ai/character-message 200 in 23ms (next.js: 8ms, application-code: 14ms)
+ GET /results/founder-at-22 200 in 465ms (next.js: 421ms, application-code: 44ms)
+ POST /api/ai/narrate-consequence 200 in 512ms (next.js: 459ms, application-code: 53ms)
+ GET /explore 200 in 56ms (next.js: 5ms, application-code: 51ms)
+ GET /experience/move-abroad-alone 200 in 93ms (next.js: 14ms, generate-params: 15ms, application-code: 64ms)
+ GET /create 200 in 1551ms (next.js: 1512ms, application-code: 39ms)
